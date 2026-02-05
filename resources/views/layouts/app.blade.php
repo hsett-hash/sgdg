@@ -22,19 +22,16 @@
             <div class="flex justify-between items-center h-16">
                 <div class="flex items-center">
                     <a href="{{ route('home') }}" class="flex items-center space-x-2">
-                        <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-                            <span class="text-white font-bold text-lg">SG</span>
-                        </div>
-                        <span class="text-xl font-bold text-gray-900">SGDG</span>
+                        <img src="{{ asset('sgdg-logo.png') }}" alt="SGDG Logo" class="h-12 w-auto">
                     </a>
                 </div>
                 <div class="hidden md:flex items-center space-x-6">
-                    <a href="{{ route('home') }}" class="text-gray-700 hover:text-blue-600 transition-colors font-medium {{ request()->routeIs('home') ? 'text-blue-600 border-b-2 border-blue-600 pb-1' : '' }}">Home</a>
+                    <a href="{{ route('home') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('home') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">Home</a>
                     <div class="relative group">
-                        <a href="{{ route('about') }}" class="text-gray-700 hover:text-blue-600 transition-colors font-medium {{ request()->routeIs('about') ? 'text-blue-600 border-b-2 border-blue-600 pb-1' : '' }}">About Us</a>
+                        <a href="{{ route('about') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('about') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">About Us</a>
                     </div>
                     <div class="relative group">
-                        <button class="text-gray-700 hover:text-blue-600 transition-colors font-medium flex items-center">
+                        <button class="text-gray-700 hover:text-[#00A650] transition-colors font-medium flex items-center">
                             Products & Services
                             <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -42,18 +39,19 @@
                         </button>
                         <div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 border border-gray-200">
                             <div class="py-2">
-                                <a href="{{ route('home') }}#telecom-infrastructure" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Telecom Infrastructure</a>
-                                <a href="{{ route('home') }}#network-maintenance" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Network Maintenance</a>
-                                <a href="{{ route('home') }}#critical-connectivity" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">Mission-Critical Connectivity</a>
-                                <a href="{{ route('about') }}#services" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors">EPC & Solution Services</a>
+                                <a href="{{ route('home') }}#telecom-infrastructure" class="block px-4 py-2 text-gray-700 hover:bg-[#00A650]/10 hover:text-[#00A650] transition-colors">Telecom Infrastructure</a>
+                                <a href="{{ route('home') }}#network-maintenance" class="block px-4 py-2 text-gray-700 hover:bg-[#00A650]/10 hover:text-[#00A650] transition-colors">Network Maintenance</a>
+                                <a href="{{ route('home') }}#critical-connectivity" class="block px-4 py-2 text-gray-700 hover:bg-[#00A650]/10 hover:text-[#00A650] transition-colors">Mission-Critical Connectivity</a>
+                                <a href="{{ route('about') }}#services" class="block px-4 py-2 text-gray-700 hover:bg-[#00A650]/10 hover:text-[#00A650] transition-colors">EPC & Solution Services</a>
                             </div>
                         </div>
                     </div>
-                    <a href="{{ route('contact') }}" class="text-gray-700 hover:text-blue-600 transition-colors font-medium {{ request()->routeIs('contact') ? 'text-blue-600 border-b-2 border-blue-600 pb-1' : '' }}">Contact Us</a>
+                    <a href="{{ route('news.index') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('news.*') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">News</a>
+                    <a href="{{ route('contact') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('contact') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">Contact Us</a>
                 </div>
                 <!-- Mobile menu button -->
                 <div class="md:hidden">
-                    <button type="button" id="mobile-menu-button" class="text-gray-700 hover:text-blue-600 focus:outline-none">
+                    <button type="button" id="mobile-menu-button" class="text-gray-700 hover:text-[#00A650] focus:outline-none">
                         <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
@@ -64,11 +62,12 @@
         <!-- Mobile menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
             <div class="px-4 pt-2 pb-3 space-y-1">
-                <a href="{{ route('home') }}" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md {{ request()->routeIs('home') ? 'bg-blue-50 text-blue-600' : '' }}">Home</a>
-                <a href="{{ route('about') }}" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md {{ request()->routeIs('about') ? 'bg-blue-50 text-blue-600' : '' }}">About Us</a>
-                <a href="{{ route('home') }}#telecom-infrastructure" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Telecom Infrastructure</a>
-                <a href="{{ route('home') }}#network-maintenance" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md">Network Maintenance</a>
-                <a href="{{ route('contact') }}" class="block px-3 py-2 text-gray-700 hover:bg-gray-100 rounded-md {{ request()->routeIs('contact') ? 'bg-blue-50 text-blue-600' : '' }}">Contact Us</a>
+                <a href="{{ route('home') }}" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md {{ request()->routeIs('home') ? 'bg-[#00A650]/10 text-[#00A650]' : '' }}">Home</a>
+                <a href="{{ route('about') }}" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md {{ request()->routeIs('about') ? 'bg-[#00A650]/10 text-[#00A650]' : '' }}">About Us</a>
+                <a href="{{ route('home') }}#telecom-infrastructure" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md">Telecom Infrastructure</a>
+                <a href="{{ route('home') }}#network-maintenance" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md">Network Maintenance</a>
+                <a href="{{ route('news.index') }}" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md {{ request()->routeIs('news.*') ? 'bg-[#00A650]/10 text-[#00A650]' : '' }}">News</a>
+                <a href="{{ route('contact') }}" class="block px-3 py-2 text-gray-700 hover:bg-[#00A650]/10 rounded-md {{ request()->routeIs('contact') ? 'bg-[#00A650]/10 text-[#00A650]' : '' }}">Contact Us</a>
             </div>
         </div>
     </nav>
@@ -82,18 +81,15 @@
     <footer class="bg-gray-900 text-white mt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div class="md:col-span-2">
+                    <div class="md:col-span-2">
                     <div class="flex items-center space-x-2 mb-4">
-                        <div class="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-                            <span class="text-white font-bold text-xl">SG</span>
-                        </div>
-                        <span class="text-2xl font-bold">SGDG</span>
+                        <img src="{{ asset('sgdg-logo.png') }}" alt="SGDG Logo" class="h-12 w-auto">
                     </div>
                     <p class="text-gray-400 text-sm mb-4 max-w-md">
                         Building Myanmar's Digital & Physical Foundations. A premier Myanmar engineering and development firm specializing in telecom infrastructure, fiber optics, and real estate development.
                     </p>
                     <div class="flex items-center space-x-4 text-sm text-gray-400">
-                        <a href="tel:+951654871" class="hover:text-white transition-colors flex items-center">
+                        <a href="tel:+951654871" class="hover:text-[#00A650] transition-colors flex items-center">
                             <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                             </svg>
@@ -104,10 +100,11 @@
                 <div>
                     <h3 class="font-semibold mb-4 text-lg">Quick Links</h3>
                     <ul class="space-y-2 text-sm">
-                        <li><a href="{{ route('home') }}" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
-                        <li><a href="{{ route('about') }}" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                        <li><a href="{{ route('about') }}#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
-                        <li><a href="{{ route('contact') }}" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="{{ route('home') }}" class="text-gray-400 hover:text-[#00A650] transition-colors">Home</a></li>
+                        <li><a href="{{ route('about') }}" class="text-gray-400 hover:text-[#00A650] transition-colors">About Us</a></li>
+                        <li><a href="{{ route('about') }}#services" class="text-gray-400 hover:text-[#00A650] transition-colors">Services</a></li>
+                        <li><a href="{{ route('news.index') }}" class="text-gray-400 hover:text-[#00A650] transition-colors">News</a></li>
+                        <li><a href="{{ route('contact') }}" class="text-gray-400 hover:text-[#00A650] transition-colors">Contact Us</a></li>
                     </ul>
                 </div>
                 <div>
@@ -139,8 +136,8 @@
                 <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
                     <p>&copy; {{ date('Y') }} Shwe Gon Development Group Co., Ltd. All rights reserved.</p>
                     <div class="flex space-x-6 mt-4 md:mt-0">
-                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
-                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-[#00A650] transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-[#00A650] transition-colors">Terms of Service</a>
                     </div>
                 </div>
             </div>

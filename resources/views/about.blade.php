@@ -5,11 +5,11 @@
 
 @section('content')
 <!-- Hero Section -->
-<section class="bg-gradient-to-br from-blue-600 via-blue-700 to-blue-900 text-white py-16">
+<section class="text-white py-16" style="background: linear-gradient(135deg, #00A650 0%, #008040 50%, #006030 100%);">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
             <h1 class="text-4xl md:text-5xl font-bold mb-4">About Us</h1>
-            <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+            <p class="text-xl text-white/90 max-w-3xl mx-auto">
                 Building Myanmar's Digital & Physical Foundations
             </p>
         </div>
@@ -34,7 +34,7 @@
 <section class="py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto">
-            <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 md:p-12">
+            <div class="bg-gradient-to-br from-[#00A650]/10 to-[#00A650]/20 rounded-2xl p-8 md:p-12 border border-[#00A650]/20">
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
                 <p class="text-xl text-gray-700 leading-relaxed mb-4">
                     To drive Myanmar's digital and physical transformation. We apply the same rigor used in building our 4-acre MIC-approved flagship landmark to constructing the nation's digital backbone.
@@ -69,7 +69,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <!-- Telecom Infrastructure -->
             <div class="bg-white p-8 rounded-xl shadow-lg">
-                <div class="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
+                <div class="w-16 h-16 bg-[#00A650] rounded-lg flex items-center justify-center mb-6">
                     <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
                     </svg>
@@ -80,15 +80,15 @@
                 </p>
                 <ul class="space-y-2 text-gray-700">
                     <li class="flex items-start">
-                        <span class="text-blue-600 mr-2">•</span>
+                        <span class="text-[#00A650] mr-2">•</span>
                         <span><strong>Fiber Optic Networks:</strong> Construction of nationwide fiber backbones and FTTH (Fiber to the Home) networks.</span>
                     </li>
                     <li class="flex items-start">
-                        <span class="text-blue-600 mr-2">•</span>
+                        <span class="text-[#00A650] mr-2">•</span>
                         <span><strong>Tower & Microwave Installation:</strong> End-to-end erection and maintenance of communication towers and microwave links.</span>
                     </li>
                     <li class="flex items-start">
-                        <span class="text-blue-600 mr-2">•</span>
+                        <span class="text-[#00A650] mr-2">•</span>
                         <span><strong>Pole Management:</strong> Construction, replacement, and sharing of telecom poles to optimize urban space and reduce visual clutter.</span>
                     </li>
                 </ul>
@@ -189,7 +189,7 @@
                     We offer a specialized service package designed to modernize aging infrastructure. Using our proprietary "Audit, Digitize, Rehabilitate" workflow, we transform disorganized legacy networks into smart, manageable assets.
                 </p>
                 <div class="space-y-6">
-                    <div class="bg-blue-50 rounded-lg p-6">
+                    <div class="bg-[#00A650]/10 rounded-lg p-6 border border-[#00A650]/20">
                         <h4 class="font-semibold text-gray-900 mb-3">Phase A: Digital Recording & Surveying (GIS Mapping)</h4>
                         <p class="text-gray-700 mb-3">We do not just fix poles; we digitize them. Our teams conduct ground surveys to create a complete Digital Record of your outside plant assets.</p>
                         <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
