@@ -46,7 +46,8 @@
                             </div>
                         </div>
                     </div>
-                    <a href="{{ route('news.index') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('news.*') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">News</a>
+                    <!-- {{ route('news.index') }} -->
+                    <a href="#" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('news.*') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">News</a>
                     <a href="{{ route('contact') }}" class="text-gray-700 hover:text-[#00A650] transition-colors font-medium {{ request()->routeIs('contact') ? 'text-[#00A650] border-b-2 border-[#00A650] pb-1' : '' }}">Contact Us</a>
                 </div>
                 <!-- Mobile menu button -->
