@@ -64,14 +64,32 @@ class S3ImageService
     }
 
     /**
-     * Get the full URL of an image stored in S3
+     * Get the full URL of an image stored in S3 or local storage
      *
-     * @param string $path The S3 path
+     * @param string $path The S3 path (e.g., 'home/hero-image.jpg' or 'local:news/image.jpg')
      * @return string The full URL
      */
     public function getImageUrl(string $path): string
     {
-        return Storage::disk('s3')->url($path);
+        // Check if it's a local storage path
+        if (str_starts_with($path, 'local:')) {
+            $localPath = str_replace('local:', '', $path);
+            return asset('storage/' . $localPath);
+        }
+
+        // Try S3
+        try {
+            $s3Configured = !empty(env('AWS_ACCESS_KEY_ID')) && !empty(env('AWS_SECRET_ACCESS_KEY')) && !empty(env('AWS_BUCKET'));
+            
+            if ($s3Configured) {
+                return Storage::disk('s3')->url($path);
+            }
+        } catch (\Exception $e) {
+            \Log::warning('S3 URL generation failed: ' . $e->getMessage());
+        }
+
+        // Fallback to local storage (public disk)
+        return asset('storage/' . $path);
     }
 
     /**

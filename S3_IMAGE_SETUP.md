@@ -18,8 +18,8 @@ Add these variables to your `.env` file:
 AWS_ACCESS_KEY_ID=your_access_key_here
 AWS_SECRET_ACCESS_KEY=your_secret_key_here
 AWS_DEFAULT_REGION=us-east-1
-AWS_BUCKET=your-bucket-name
-AWS_URL=https://your-bucket-name.s3.amazonaws.com
+AWS_BUCKET=gn-sgdg-bucket
+AWS_URL=https://gn-sgdg-bucket.s3.amazonaws.com
 AWS_ROOT=  # Optional: root folder in bucket (leave empty for root)
 ```
 
@@ -40,7 +40,7 @@ AWS_ROOT=  # Optional: root folder in bucket (leave empty for root)
             "Effect": "Allow",
             "Principal": "*",
             "Action": "s3:GetObject",
-            "Resource": "arn:aws:s3:::your-bucket-name/*"
+            "Resource": "arn:aws:s3:::gn-sgdg-bucket/*"
         }
     ]
 }
